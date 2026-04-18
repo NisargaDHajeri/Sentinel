@@ -1,0 +1,17 @@
+.app {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* Additional app-specific styles */
+.dashboard-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-container {
+    padding: 0.5rem;
+  }
+}

@@ -1,0 +1,83 @@
+2026-04-18 06:17:49,999 - INFO - TEST THREAT: user_test - Score: 0.750 - Action: Block Access - Status: Anomaly
+2026-04-18 06:17:50,000 - INFO - TEST THREAT: attacker_001 - Score: 0.920 - Action: Isolate Node - Status: Anomaly
+2026-04-18 06:17:50,001 - INFO - TEST THREAT: user_123 - Score: 0.150 - Action: Monitor - Status: Normal
+2026-04-18 06:19:53,173 - INFO - THREAT DETECTED: CFO - Score: 1.017 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,176 - INFO - THREAT DETECTED: Finance Manager - Score: 0.907 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:19:53,177 - INFO - THREAT DETECTED: Auditor - Score: 0.599 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,178 - INFO - THREAT DETECTED: Accountant B - Score: 1.045 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,187 - INFO - THREAT DETECTED: Analyst A - Score: 0.931 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:19:53,190 - INFO - THREAT DETECTED: Finance Manager - Score: 1.338 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,191 - INFO - THREAT DETECTED: Finance Manager - Score: 0.617 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:19:53,192 - INFO - THREAT DETECTED: Auditor - Score: 0.680 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,194 - INFO - THREAT DETECTED: Accountant A - Score: 0.747 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,198 - INFO - THREAT DETECTED: Analyst B - Score: 0.804 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,209 - INFO - THREAT DETECTED: Treasury Manager - Score: 0.592 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,214 - INFO - THREAT DETECTED: Treasury Manager - Score: 0.837 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:19:53,219 - INFO - THREAT DETECTED: Accountant B - Score: 1.046 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,220 - INFO - THREAT DETECTED: Analyst B - Score: 0.577 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,225 - INFO - THREAT DETECTED: CFO - Score: 0.891 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,226 - INFO - THREAT DETECTED: Analyst B - Score: 0.626 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:19:53,226 - INFO - THREAT DETECTED: Finance Manager - Score: 0.879 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,227 - INFO - THREAT DETECTED: Analyst A - Score: 0.768 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:19:53,228 - INFO - THREAT DETECTED: Accountant A - Score: 0.622 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:19:53,228 - INFO - THREAT DETECTED: Finance Manager - Score: 0.617 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,413 - INFO - THREAT DETECTED: CFO - Score: 1.017 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,414 - INFO - THREAT DETECTED: Finance Manager - Score: 0.907 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:20:09,415 - INFO - THREAT DETECTED: Auditor - Score: 0.599 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,415 - INFO - THREAT DETECTED: Accountant B - Score: 1.045 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,415 - INFO - THREAT DETECTED: Analyst A - Score: 0.931 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:20:09,415 - INFO - THREAT DETECTED: Finance Manager - Score: 1.338 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,415 - INFO - THREAT DETECTED: Finance Manager - Score: 0.617 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:20:09,417 - INFO - THREAT DETECTED: Auditor - Score: 0.680 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,417 - INFO - THREAT DETECTED: Accountant A - Score: 0.747 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,417 - INFO - THREAT DETECTED: Analyst B - Score: 0.804 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,419 - INFO - THREAT DETECTED: Treasury Manager - Score: 0.592 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,419 - INFO - THREAT DETECTED: Treasury Manager - Score: 0.837 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:20:09,419 - INFO - THREAT DETECTED: Accountant B - Score: 1.046 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,420 - INFO - THREAT DETECTED: Analyst B - Score: 0.577 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,421 - INFO - THREAT DETECTED: CFO - Score: 0.891 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,421 - INFO - THREAT DETECTED: Analyst B - Score: 0.626 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:20:09,421 - INFO - THREAT DETECTED: Finance Manager - Score: 0.879 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,422 - INFO - THREAT DETECTED: Analyst A - Score: 0.768 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:20:09,422 - INFO - THREAT DETECTED: Accountant A - Score: 0.622 - Action: Isolate node + direct reports - Status: Anomaly
+2026-04-18 06:20:09,422 - INFO - THREAT DETECTED: Finance Manager - Score: 0.617 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:25:00,350 - INFO - THREAT DETECTED: CFO - Score: 0.995 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,350 - INFO - THREAT DETECTED: Finance Manager - Score: 0.759 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,350 - INFO - THREAT DETECTED: Auditor - Score: 0.941 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,352 - INFO - THREAT DETECTED: Accountant B - Score: 0.575 - Action: Log only - Status: Anomaly
+2026-04-18 06:25:00,353 - INFO - THREAT DETECTED: Analyst A - Score: 0.749 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,355 - INFO - THREAT DETECTED: Finance Manager - Score: 0.779 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,355 - INFO - THREAT DETECTED: Finance Manager - Score: 0.783 - Action: Log only - Status: Anomaly
+2026-04-18 06:25:00,355 - INFO - THREAT DETECTED: Auditor - Score: 0.728 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,356 - INFO - THREAT DETECTED: Accountant A - Score: 1.037 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,356 - INFO - THREAT DETECTED: Analyst B - Score: 0.587 - Action: Log only - Status: Anomaly
+2026-04-18 06:25:00,356 - INFO - THREAT DETECTED: Treasury Manager - Score: 1.018 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,356 - INFO - THREAT DETECTED: Treasury Manager - Score: 0.976 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,357 - INFO - THREAT DETECTED: Accountant B - Score: 1.149 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,357 - INFO - THREAT DETECTED: Analyst B - Score: 0.713 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,358 - INFO - THREAT DETECTED: CFO - Score: 0.894 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:25:00,358 - INFO - THREAT DETECTED: Analyst B - Score: 0.833 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,359 - INFO - THREAT DETECTED: Finance Manager - Score: 1.230 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,359 - INFO - THREAT DETECTED: Analyst A - Score: 0.559 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,359 - INFO - THREAT DETECTED: Accountant A - Score: 0.648 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:00,359 - INFO - THREAT DETECTED: Finance Manager - Score: 0.745 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,721 - INFO - THREAT DETECTED: CFO - Score: 0.995 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,722 - INFO - THREAT DETECTED: Finance Manager - Score: 0.759 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,723 - INFO - THREAT DETECTED: Auditor - Score: 0.941 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,723 - INFO - THREAT DETECTED: Accountant B - Score: 0.575 - Action: Log only - Status: Anomaly
+2026-04-18 06:25:13,723 - INFO - THREAT DETECTED: Analyst A - Score: 0.749 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,724 - INFO - THREAT DETECTED: Finance Manager - Score: 0.779 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,724 - INFO - THREAT DETECTED: Finance Manager - Score: 0.783 - Action: Log only - Status: Anomaly
+2026-04-18 06:25:13,725 - INFO - THREAT DETECTED: Auditor - Score: 0.728 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,725 - INFO - THREAT DETECTED: Accountant A - Score: 1.037 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,726 - INFO - THREAT DETECTED: Analyst B - Score: 0.587 - Action: Log only - Status: Anomaly
+2026-04-18 06:25:13,726 - INFO - THREAT DETECTED: Treasury Manager - Score: 1.018 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,726 - INFO - THREAT DETECTED: Treasury Manager - Score: 0.976 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,726 - INFO - THREAT DETECTED: Accountant B - Score: 1.149 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,726 - INFO - THREAT DETECTED: Analyst B - Score: 0.713 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,726 - INFO - THREAT DETECTED: CFO - Score: 0.894 - Action: Isolate node only - Status: Anomaly
+2026-04-18 06:25:13,728 - INFO - THREAT DETECTED: Analyst B - Score: 0.833 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,728 - INFO - THREAT DETECTED: Finance Manager - Score: 1.230 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,728 - INFO - THREAT DETECTED: Analyst A - Score: 0.559 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,728 - INFO - THREAT DETECTED: Accountant A - Score: 0.648 - Action: Escalate to SOC - Status: Anomaly
+2026-04-18 06:25:13,728 - INFO - THREAT DETECTED: Finance Manager - Score: 0.745 - Action: Escalate to SOC - Status: Anomaly
